@@ -8,7 +8,9 @@
 <p align="center"><b>Thai Hoang Dao</b></p>
 <p align="center"><a href="mailto:thaihoang.workspace@gmail.com"><img src="./assets/links/email.svg" alt="thaihoang.workspace@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/th%C3%A1i-ho%C3%A0ng-%C4%91%C3%A0o-9202b8357/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-**On the surface.** A third-year IT student at Hanoi University of Science and Technology.
+**On the surface.** 
+
+A third-year IT student at Hanoi University of Science and Technology.
 
 DOB: 01/08/2005
 
