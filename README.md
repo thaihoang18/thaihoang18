@@ -1,11 +1,56 @@
-# 👾 About Me:
-A third-year IT student at Hanoi University of Science and Technology.<br><br>DOB: 01/08/2005<br>Gender: Male<br>Contact: thaihoang.workspace@gmail.com
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-hero-dark.svg">
+  <img alt="Thai Hoang Dao: GitHub profile. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 216 metres, the twilight zone." src="./assets/fathom-hero-light.svg" width="100%">
+</picture>
+</p>
 
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=thaihoang18&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=thaihoang18&theme=github_dark_dimmed&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=thaihoang18&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center"><b>Thai Hoang Dao</b></p>
+<p align="center"><a href="mailto:thaihoang.workspace@gmail.com"><img src="./assets/links/email.svg" alt="thaihoang.workspace@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/th%C3%A1i-ho%C3%A0ng-%C4%91%C3%A0o-9202b8357/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**On the surface.** A third-year IT student at Hanoi University of Science and Technology.
+
+DOB: 01/08/2005
+
+Gender: Male
+
+Contact: thaihoang.workspace@gmail.com
+
+#### Dive log
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-log-dark.svg">
+  <img alt="The last 365 days as a dive: 216 metres down at one metre per contribution, reaching the twilight zone (the twilight zone on December 19). 45 active days, longest streak 5 days, longest break 97 days, 3 followers, 5 stars, 2 years on GitHub. Languages: Jupyter Notebook 47%, JavaScript 23%, TypeScript 15%, CSS 6%, HTML 3%." src="./assets/fathom-log-light.svg" width="100%">
+</picture>
+</p>
+
+<details>
+<summary><sub>Reading the dive log</sub></summary>
+
+- **Depth:** one metre per contribution in the last 12 months. 216 m puts you in the twilight zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
+- **The descent:** your year as one dive, left to right. The line drops as contributions add up and runs flat through breaks. Each bubble is an active day; bigger bubbles are busier days. You reached the twilight zone on December 19.
+- **Logbook:** bottom time is active days, longest dive is the longest streak, safety stop is the longest break, visibility is followers, treasure is stars, and time in the water is years on GitHub.
+- **Species spotted:** language share by bytes across public repositories. The Latin is made up.
+- **On sonar:** featured repositories. The nearer the centre, the more stars.
+- **The opening shot:** the reef is the last 52 weeks, one coral per week. Taller corals are busier weeks, and each glowing polyp is one active day. The fish are featured repositories, sized by stars.
+
+<sub>Artwork: original animated SVG, generated by README Templates · template: Fathom. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+#### Sightings
+
+- **[HUST_BOOK_STORE](https://github.com/thaihoang18/HUST_BOOK_STORE)** · the very first team project at hust :3  
+  <sub>Java · ★ 1</sub>
+- **[VietnameseMancala](https://github.com/thaihoang18/VietnameseMancala)** · A Vietnamese Mancala engine using Minimax and Alpha - Beta pruning  
+  <sub>Python · ★ 1</sub>
+- **[co-gi-nau-do](https://github.com/thaihoang18/co-gi-nau-do)** · Nhận diện nguyên liệu từ ảnh, khám phá món ăn từ những gì bạn có.  An Android app for ingredient detection and AI-powered recipe suggestions.  
+  <sub>Jupyter Notebook · ★ 1</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-end-dark.svg">
+  <img alt="Back at the surface beside a diver-down buoy and a message in a bottle. Thanks for diving in. The water’s fine. Come say hi." src="./assets/fathom-end-light.svg" width="100%">
+</picture>
+</p>
